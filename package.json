@@ -1,9 +1,12 @@
 {
-  "name": "react-mcp",
+  "name": "@iflow-mcp/react-mcp",
   "version": "0.1.0",
   "description": "A React MCP server for Claude integration",
   "type": "module",
   "main": "index.js",
+  "bin": {
+    "react-mcp": "index.js"
+  },
   "scripts": {
     "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
